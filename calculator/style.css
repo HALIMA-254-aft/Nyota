@@ -1,0 +1,79 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  margin: 2em;
+}
+
+.calculator-container {
+  width: 320px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1em;
+}
+
+#calculator {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5em;
+}
+
+#display {
+  grid-column: span 4;
+  background-color: #222;
+  color: #fff;
+  padding: 1em;
+  font-size: 2em;
+  text-align: right;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+button {
+  padding: 1.2em;
+  font-size: 1.2em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.1s, background-color 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Number buttons */
+.btn.num {
+  background-color: #e0e0e0;
+}
+
+/* Operator buttons */
+.btn.op {
+  background-color: #ff9500;
+  color: #fff;
+}
+
+/* Equals button */
+.btn.eq {
+  background-color: #34c759;
+  color: #fff;
+}
+
+/* Clear button */
+.btn.clear {
+  grid-column: span 4;
+  background-color: #ff3b30;
+  color: #fff;
+}
+
+#history {
+  max-height: 150px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  padding: 0.5em;
+  margin-top: 1em;
+  border-radius: 5px;
+  list-style-type: decimal;
+}
