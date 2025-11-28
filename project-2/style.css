@@ -1,0 +1,118 @@
+/* Global Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: rgb(126, 58, 58);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+header p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/* Nav Links */
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc00;
+    text-decoration: underline;
+}
+
+/* Header Images */
+header img {
+    width: 300px;
+    height: auto;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+section h2,
+section h3,
+section h4 {
+    color: #003366;
+}
+
+/* Lists */
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Form Styles */
+form, input, button {
+    display: block;
+    margin: 10px auto;
+    width: 80%;
+    max-width: 400px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #999;
+    font-size: 16px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+button {
+    background: #003366;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 100px;
+}
+
+button:hover {
+    background: #0055aa;
+}
+
+/* Footer */
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Marquee Styling */
+.Marquee {
+    margin-top: 10px;
+}
+
+marquee {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffcc00;
+}
